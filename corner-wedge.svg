@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="675" height="700" viewBox="215 -15 675 700" role="img" aria-labelledby="title desc">
+  <title id="title">圆角四分之一楔的分段弧长</title>
+  <desc id="desc">圆心在 (0,0)，内半径 0、外半径 40，角度 0 到 1.5708，两端圆角半径 8。外弧从 (10.0000,-38.7298) 到 (38.7298,-10.0000)，弧长 42.6174；上方和右方圆角各长 14.5878；两条直边各长 30.9839。原直角尖 (0,-40) 与 (40,0) 用空心小圈标出，直角外弧不画；圆心有小十字。</desc>
+
+  <rect x="215" y="-15" width="675" height="700" fill="#ffffff"/>
+
+  <!-- 所有几何坐标均为题面量测坐标；组变换把数据单位映射为屏幕像素。 -->
+  <g transform="translate(260 600) scale(14)">
+    <!-- 完整实线边界：左直边 O->(0,-30.9839)、上圆角、外弧、右圆角、下直边 ->O。 -->
+    <path id="rounded-quarter-wedge-outline" d="M0,-30.9839A8,8,0,0,1,10,-38.7298A40,40,0,0,1,38.7298,-10A8,8,0,0,1,30.9839,0L0,0Z" fill="none" stroke="#111827" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="miter"/>
+
+    <!-- 圆心 (0,0) 的小十字。 -->
+    <g id="center-cross" stroke="#111827" stroke-width="0.1857" stroke-linecap="round">
+      <line x1="-1.2143" y1="0" x2="1.2143" y2="0"/>
+      <line x1="0" y1="-1.2143" x2="0" y2="1.2143"/>
+    </g>
+
+    <!-- 留在实线外面的两个原直角尖；空心圈不与任何实线相接。 -->
+    <g id="original-right-angle-tips" fill="none" stroke="#111827" stroke-width="0.1714">
+      <circle id="tip-top-0-minus-40" cx="0" cy="-40" r="0.9286"/>
+      <circle id="tip-right-40-0" cx="40" cy="0" r="0.9286"/>
+    </g>
+
+    <!-- 分段长度标注：外弧一个，两个圆角各一个。 -->
+    <g id="segment-length-labels">
+      <text id="length-outer" x="31.7143" y="-31.5714" text-anchor="middle" dominant-baseline="central" font-family="Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', sans-serif" font-size="2.0714" font-weight="600" fill="#1f2937" stroke="#ffffff" stroke-width="0.2286" paint-order="stroke" stroke-linejoin="round">42.6174</text>
+      <text id="length-fillet-top" x="6.4286" y="-34.1429" text-anchor="middle" dominant-baseline="central" font-family="Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', sans-serif" font-size="2.0714" font-weight="600" fill="#1f2937" stroke="#ffffff" stroke-width="0.2286" paint-order="stroke" stroke-linejoin="round">14.5878</text>
+      <text id="length-fillet-right" x="30" y="-3.7143" text-anchor="middle" dominant-baseline="central" font-family="Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', sans-serif" font-size="2.0714" font-weight="600" fill="#1f2937" stroke="#ffffff" stroke-width="0.2286" paint-order="stroke" stroke-linejoin="round">14.5878</text>
+    </g>
+  </g>
+</svg>
